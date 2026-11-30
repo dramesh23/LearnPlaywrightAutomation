@@ -1,0 +1,23 @@
+{
+  "name": "learnplaywrightautomation",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dramesh23/LearnPlaywrightAutomation.git"
+  },
+  "keywords": [],
+  "author": "Deekshitha Ramesh",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/dramesh23/LearnPlaywrightAutomation/issues"
+  },
+  "homepage": "https://github.com/dramesh23/LearnPlaywrightAutomation#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.11"
+  }
+}
