@@ -1,0 +1,108 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TTACart - Login</title>
+  <meta name="description" content="TTACart e-commerce practice app by The Testing Academy - login page. Test users for Playwright practice: standard_user, locked_out_user, problem_user, performance_glitch_user, error_user, visual_user. Password: tta_secret">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;700&amp;display=swap">
+  <link rel="canonical" href="https://app.thetestingacademy.com/playwright/ttacart/index.html">
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="TTACart - Login">
+  <meta property="og:description" content="TTACart e-commerce practice app by The Testing Academy - login page. Test users for Playwright practice: standard_user, locked_out_user, problem_user, performance_glitch_user, error_user, visual_user. Password: tta_secret">
+  <meta property="og:image" content="https://app.thetestingacademy.com/og-image.png">
+  <meta property="og:url" content="https://app.thetestingacademy.com/playwright/ttacart/index.html">
+  <meta property="og:site_name" content="The Testing Academy">
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="TTACart - Login">
+  <meta name="twitter:description" content="TTACart e-commerce practice app by The Testing Academy - login page. Test users for Playwright practice: standard_user, locked_out_user, problem_user, performance_glitch_user, error_user, visual_user. Password: tta_secret">
+  <meta name="twitter:image" content="https://app.thetestingacademy.com/og-image.png">
+  <!-- LearningResource JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LearningResource",
+    "name": "TTACart - Login",
+    "description": "TTACart e-commerce practice app by The Testing Academy - login page. Test users for Playwright practice: standard_user, locked_out_user, problem_user, performance_glitch_user, error_user, visual_user. Password: tta_secret",
+    "url": "https://app.thetestingacademy.com/playwright/ttacart/index.html",
+    "educationalLevel": "Beginner",
+    "learningResourceType": "Practice",
+    "inLanguage": "en",
+    "provider": {
+      "@type": "Organization",
+      "name": "The Testing Academy",
+      "url": "https://thetestingacademy.com"
+    },
+    "timeRequired": "PT30M"
+  }
+  </script>
+  <!-- BreadcrumbList JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Practice",
+        "item": "https://app.thetestingacademy.com/playwright/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "TTACart project"
+      }
+    ]
+  }
+  </script>
+
+  <link rel="stylesheet" href="./ttacart.css">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="alternate icon" type="image/x-icon" href="/favicon.ico">
+  <link rel="apple-touch-icon" href="/favicon.svg">
+  <script defer="" data-website-id="6bbc72acfd3bce1d" src="https://insights.thetestingacademy.com/js/script.js"></script>
+</head>
+<body data-page="login">
+  <div class="login-shell">
+    <h1 class="tta-brand-title">TTACart</h1>
+
+    <div class="login-card" data-test="login-container">
+      <form id="login-form" autocomplete="off">
+        <div class="field">
+          <input id="user-name" name="user-name" type="text" placeholder="Username" data-test="username" autocomplete="username" required="">
+        </div>
+        <div class="field">
+          <input id="password" name="password" type="password" placeholder="Password" data-test="password" autocomplete="current-password" required="">
+        </div>
+        <div class="login-error is-visible" id="login-error" data-test="error" role="alert">Epic sadface: Sorry, this user has been locked out.</div>
+        <button type="submit" class="login-btn" id="login-button" data-test="login-button">Login</button>
+      </form>
+    </div>
+
+    <div class="login-hint">
+      <div>
+        <h4>Accepted usernames are:</h4>
+        <p data-test="login-credentials">
+          standard_user<br>
+          locked_out_user<br>
+          problem_user<br>
+          performance_glitch_user<br>
+          error_user<br>
+          visual_user
+        </p>
+      </div>
+      <div>
+        <h4>Password for all users:</h4>
+        <p data-test="login-password">tta_secret</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="./ttacart.js" defer=""></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon="{&quot;version&quot;:&quot;2024.11.0&quot;,&quot;token&quot;:&quot;f3f042800a1e4fac89355305f7112913&quot;,&quot;r&quot;:1,&quot;spa&quot;:2}" crossorigin="anonymous"></script>
+
+
+</body></html>

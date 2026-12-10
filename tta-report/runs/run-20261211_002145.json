@@ -1,0 +1,6 @@
+{
+  "runId": "20261211_002145",
+  "tests": {
+    "chromium › 06_playwright_locators\\17_TC_PW_TTA_CART.spec.ts › Verify TTA Cart Locked out user": "passed"
+  }
+}

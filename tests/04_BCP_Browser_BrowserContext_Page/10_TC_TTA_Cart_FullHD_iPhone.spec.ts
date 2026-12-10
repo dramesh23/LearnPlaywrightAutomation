@@ -10,7 +10,7 @@ test('TC with the with Full HD', async({ browser})=>{
         permissions: ['geolocation'],
     });
     const page = await context.newPage();
-    await page.goto('https://app.vwo.com/#login');
+    await page.goto('https://app.thetestingacademy.com/playwright/ttacart/');
     await context.close();
 
 
@@ -27,6 +27,6 @@ test('mobile context', async ({ browser }) => {
     };
     const context = await browser.newContext(iPhone);
     const page = await context.newPage();
-    await page.goto("https://app.vwo.com/#login");
+    await page.goto("https://app.thetestingacademy.com/playwright/ttacart/");
     await context.close();
 });

@@ -3,7 +3,10 @@ import{test,expect, Locator } from '@playwright/test';
 test('Verify free Trial page or wingfiy', async ({page}) => {
 
     let email  = "abc@gmail.com";
-    await page.goto("https://wingify.com/free-trial/");
+    await page.goto("https://wingify.com/free-trial/",{
+        referer: "https://google.com",
+        waitUntil: "load"
+    });
         let emailInput: Locator = page.locator('#free-trial-step1-email');
         await emailInput.fill(email);
 
