@@ -1,0 +1,6 @@
+{
+  "runId": "20261216_073045",
+  "tests": {
+    "chromium › 10_webTables\\20_wt_Checkbox_test02.spec.ts › validate web tables and verify the data": "timedOut"
+  }
+}
